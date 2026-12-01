@@ -1,4 +1,4 @@
-# Viscosity of deep eutectic solvents: leakage-free deep learning vs the group-contribution model (revision 3)
+# Viscosity of deep eutectic solvents
 
 Code, data, trained models and results for the manuscript *Interpretable, Uncertainty-Aware Viscosity
 Prediction of Deep Eutectic Solvents via Deep Learning with Physicochemically Informed Featurization*. The current manuscript, Supporting Information and reviewer response are in `docs/`.
