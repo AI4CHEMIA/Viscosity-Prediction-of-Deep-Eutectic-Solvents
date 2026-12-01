@@ -1,0 +1,154 @@
+{
+ "_note": "Frozen from validation-only development (Results/validation/*). Selection criterion J = AARD + 0.1 CVaR1% on V_rec.",
+ "pp": {
+  "k_hba": 10,
+  "k_hbd": 20,
+  "k_gc": 40
+ },
+ "ts": {
+  "model": "ts",
+  "hidden": [
+   448,
+   448
+  ],
+  "dropout": 0.05161752604239411,
+  "lr": 0.0005424727147777779,
+  "wd": 0.0002004711978328516,
+  "batch": 32,
+  "epochs": 800,
+  "loss": "mix",
+  "alpha": 0.7,
+  "c": 0.1,
+  "ckpt": "J"
+ },
+ "cr": {
+  "model": "cr",
+  "hidden_A": [
+   64,
+   64
+  ],
+  "hidden_D": [
+   256,
+   256
+  ],
+  "hidden_I": [
+   128,
+   128
+  ],
+  "dropout": 0.05,
+  "lr": 0.003,
+  "wd": 0.002,
+  "batch": 64,
+  "epochs": 600,
+  "loss": "mix",
+  "alpha": 0.7,
+  "c": 0.1,
+  "ckpt": "J"
+ },
+ "plain": {
+  "model": "plain",
+  "hidden": [
+   192,
+   192,
+   192
+  ],
+  "dropout": 0.0075,
+  "lr": 0.0019557,
+  "wd": 1.036e-05,
+  "batch": 64,
+  "epochs": 600,
+  "loss": "mae",
+  "ckpt": "J"
+ },
+ "xgb": {
+  "n_estimators": 2400,
+  "max_depth": 5,
+  "learning_rate": 0.045131236532779714,
+  "subsample": 0.5134483157356182,
+  "colsample_bytree": 0.8489289223786893,
+  "min_child_weight": 3.0148860517251252,
+  "reg_lambda": 0.0024354634227806943,
+  "reg_alpha": 0.029537947047612235,
+  "pp": {
+   "k_hba": 10,
+   "k_hbd": 20,
+   "k_gc": 40
+  }
+ },
+ "rf": {
+  "n_estimators": 400,
+  "max_depth": 20,
+  "min_samples_leaf": 1,
+  "max_features": 0.297145525858402,
+  "pp": {
+   "k_hba": 20,
+   "k_hbd": 40,
+   "k_gc": 20
+  }
+ },
+ "cat": {
+  "iterations": 1750,
+  "depth": 6,
+  "learning_rate": 0.038653082940637004,
+  "l2_leaf_reg": 0.8150098115491919,
+  "random_strength": 0.2704279526007743,
+  "bagging_temperature": 1.2681836508579993,
+  "pp": {
+   "k_hba": 20,
+   "k_hbd": 40,
+   "k_gc": 20
+  }
+ },
+ "final": {
+  "name": "CR-TS-MLP-B",
+  "prior": "CR",
+  "_note": "chosen on V_rec by J among TS, CR, TS+CR, each with/without the Bayesian mixture update (Results/validation/final_composition_vrec.csv)"
+ },
+ "bayes": {
+  "se": 0.03,
+  "sA": 0.05,
+  "sB": 0.02,
+  "sC": 0.3
+ },
+ "edl": {
+  "model": "edl",
+  "hidden": [
+   448,
+   448
+  ],
+  "dropout": 0.05161752604239411,
+  "lr": 0.0005424727147777779,
+  "wd": 0.0002004711978328516,
+  "batch": 32,
+  "epochs": 800,
+  "loss": "mix",
+  "alpha": 0.7,
+  "c": 0.1,
+  "ckpt": "J",
+  "hidden_unc": [
+   128,
+   128
+  ],
+  "lam": 0.001,
+  "_note": "lambda chosen by V_rec CRPS among 0.001, 0.01, 0.1 (Results/edl/prob_vrec.csv)"
+ },
+ "hetero": {
+  "model": "hetero",
+  "hidden": [
+   448,
+   448
+  ],
+  "dropout": 0.05161752604239411,
+  "lr": 0.0005424727147777779,
+  "wd": 0.0002004711978328516,
+  "batch": 32,
+  "epochs": 800,
+  "loss": "mix",
+  "alpha": 0.7,
+  "c": 0.1,
+  "ckpt": "J"
+ },
+ "ood_route_file": "code/configs/ood_route.json",
+ "posterior_kappa": 1.0,
+ "posterior_df": 2.5
+}

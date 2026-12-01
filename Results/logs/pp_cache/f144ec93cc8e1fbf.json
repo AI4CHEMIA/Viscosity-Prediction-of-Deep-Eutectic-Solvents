@@ -1,0 +1,1 @@
+{"k": {"hba": 0, "hbd": 0, "gc": 0, "hba3d": 0, "hbd3d": 0}, "max_missing": 0.05, "r_max": 0.95, "seed": 0, "drop": ["MW_HBA", "MW_HBD", "type_I", "type_II", "type_III", "type_IV", "type_V"], "columns": ["T_K", "x_HBA", "x_HBD"], "medians": {"T_K": 313.15, "x_HBA": 0.333, "x_HBD": 0.667}, "selected": {}, "n_fit": 1189, "n_candidates": 0, "relevance_top": {}}

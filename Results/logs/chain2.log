@@ -1,0 +1,68 @@
+== gcv HBD Ref 20:17:30
+    name grouping       novelty    N    AARD  MedARD    CVaR1   MaxARD       J  over20  coverage
+ts_final      HBD           NaN 1486 146.062  50.339 3862.987 6847.442 532.361   70.39       1.0
+ts_final      HBD new_component 1486 146.062  50.339      NaN      NaN     NaN     NaN       NaN | 610s
+    name grouping       novelty    N     AARD  MedARD      CVaR1      MaxARD         J  over20  coverage
+cr_final      HBD           NaN 1486 4483.964  42.455 414435.138 1464392.812 45927.477  70.256       1.0
+cr_final      HBD new_component 1486 4483.964  42.455        NaN         NaN       NaN     NaN       NaN | 303s
+     name grouping       novelty    N    AARD  MedARD    CVaR1   MaxARD       J  over20  coverage
+cat_final      HBD           NaN 1486 146.979   51.96 3642.378 4232.284 511.217  81.629       1.0
+cat_final      HBD new_component 1486 146.979   51.96      NaN      NaN     NaN     NaN       NaN | 178s
+    name grouping       novelty    N   AARD  MedARD   CVaR1  MaxARD       J  over20  coverage
+ts_final      Ref           NaN 1486 66.752  29.776 683.043 854.219 135.056  61.306       1.0
+ts_final      Ref  seen_mixture  243 10.073   8.766     NaN     NaN     NaN     NaN       NaN
+ts_final      Ref      new_comp  159 37.955  18.094     NaN     NaN     NaN     NaN       NaN
+ts_final      Ref   known_parts  326 47.366  25.660     NaN     NaN     NaN     NaN       NaN
+ts_final      Ref new_component  758 99.300  55.223     NaN     NaN     NaN     NaN       NaN | 670s
+    name grouping       novelty    N    AARD  MedARD     CVaR1     MaxARD       J  over20  coverage
+cr_final      Ref           NaN 1486 440.421  26.889 37049.584 203042.124 4145.38  59.489       1.0
+cr_final      Ref  seen_mixture  243  10.329   8.844       NaN        NaN     NaN     NaN       NaN
+cr_final      Ref      new_comp  159  26.125  16.477       NaN        NaN     NaN     NaN       NaN
+cr_final      Ref   known_parts  326  44.061  21.961       NaN        NaN     NaN     NaN       NaN
+cr_final      Ref new_component  758 835.671  49.255       NaN        NaN     NaN     NaN       NaN | 253s
+     name grouping       novelty    N    AARD  MedARD    CVaR1   MaxARD       J  over20  coverage
+cat_final      Ref           NaN 1486 129.623  32.451 4297.663 5198.776 559.389  61.978       1.0
+cat_final      Ref  seen_mixture  243  12.775  10.850      NaN      NaN     NaN     NaN       NaN
+cat_final      Ref      new_comp  159  52.484  21.999      NaN      NaN     NaN     NaN       NaN
+cat_final      Ref   known_parts  326  58.697  20.795      NaN      NaN     NaN     NaN       NaN
+cat_final      Ref new_component  758 213.767  60.034      NaN      NaN     NaN     NaN       NaN | 142s
+== edl pair 20:53:50
+    name grouping       novelty    N   AARD  MedARD   CVaR1   MaxARD       J  over20  coverage
+edl_pair     pair           NaN 1486 48.104  25.990 600.714 1772.377 108.175  58.614       1.0
+edl_pair     pair   known_parts  999 41.485  23.889     NaN      NaN     NaN     NaN       NaN
+edl_pair     pair new_component  487 61.681  29.727     NaN      NaN     NaN     NaN       NaN | 670s
+== edl decomposition 21:05:03
+{'experiment': 'reference', 'level': '100% data, no added noise', 'seed': 100, 'V_rec_AARD': 7.089627509236119, 'median_epistemic_Vrec': 0.00022121029625533624, 'median_aleatoric_Vrec': 0.002952749155992535, 'median_aleatoric_fit': 0.003225669020444126, 'spearman_epistemic_vs_reference': 1.0, 'spearman_aleatoric_vs_reference': 1.0}
+{'experiment': 'initialisation', 'level': '100% data, no added noise', 'seed': 101, 'V_rec_AARD': 7.13660977491722, 'median_epistemic_Vrec': 0.00035229088452798764, 'median_aleatoric_Vrec': 0.004410921414900781, 'median_aleatoric_fit': 0.004520325256211315, 'spearman_epistemic_vs_reference': 0.9264293960697927, 'spearman_aleatoric_vs_reference': 0.9430252308297247}
+{'experiment': 'initialisation', 'level': '100% data, no added noise', 'seed': 102, 'V_rec_AARD': 7.206229256373922, 'median_epistemic_Vrec': 0.0003414974943133747, 'median_aleatoric_Vrec': 0.003582860641425936, 'median_aleatoric_fit': 0.0037442483047472955, 'spearman_epistemic_vs_reference': 0.9454894997679275, 'spearman_aleatoric_vs_reference': 0.9579951619452532}
+{'experiment': 'reduced data', 'level': '50% of fitting mixtures (600 records)', 'seed': 100, 'V_rec_AARD': 21.449862131206704, 'median_epistemic_Vrec': 0.0004024551465862051, 'median_aleatoric_Vrec': 0.004628424407301727, 'median_aleatoric_fit': 0.004736633022966711, 'spearman_epistemic_vs_reference': 0.7931544485583859, 'spearman_aleatoric_vs_reference': 0.7885537723924801}
+{'experiment': 'reduced data', 'level': '25% of fitting mixtures (277 records)', 'seed': 100, 'V_rec_AARD': 48.15785711409258, 'median_epistemic_Vrec': 0.0005105843423331381, 'median_aleatoric_Vrec': 0.0040667919048897145, 'median_aleatoric_fit': 0.00414302805705353, 'spearman_epistemic_vs_reference': 0.3011161261602926, 'spearman_aleatoric_vs_reference': 0.2941433397993397}
+{'experiment': 'label noise', 'level': 'added N(0, 0.10^2) to ln eta (expected +0.0100)', 'seed': 100, 'V_rec_AARD': 10.429141742733576, 'median_epistemic_Vrec': 0.0016952876446361875, 'median_aleatoric_Vrec': 0.01573093496408462, 'median_aleatoric_fit': 0.016030760199051995, 'spearman_epistemic_vs_reference': 0.6482256090715482, 'spearman_aleatoric_vs_reference': 0.6922093466838771}
+{'experiment': 'label noise', 'level': 'added N(0, 0.20^2) to ln eta (expected +0.0400)', 'seed': 100, 'V_rec_AARD': 14.022256662754177, 'median_epistemic_Vrec': 0.005161957043606165, 'median_aleatoric_Vrec': 0.028465523705020927, 'median_aleatoric_fit': 0.028609479793825655, 'spearman_epistemic_vs_reference': 0.3219864509891426, 'spearman_aleatoric_vs_reference': 0.4053811769397601}
+replicate groups 28 median inter-source var 0.004942249782983582 median model aleatoric 0.0032695537741109595 spearman 0.7044334975369457
+== ablation 21:17:40
+      name  seed   N    AARD  MedARD    CVaR1   MaxARD       J  over20
+abl_A1_T_x     0 278 134.527  70.729 1659.591 2425.948 300.486  85.612 | 139s
+      name grouping       novelty    N     AARD  MedARD     CVaR1     MaxARD        J  over20  coverage
+abl_A1_T_x     pair           NaN 1486  714.325  73.442 46728.467 192602.669 5387.172  87.012       1.0
+abl_A1_T_x     pair   known_parts  999  226.461  76.236       NaN        NaN      NaN     NaN       NaN
+abl_A1_T_x     pair new_component  487 1715.098  66.117       NaN        NaN      NaN     NaN       NaN | 703s
+               name  seed   N   AARD  MedARD   CVaR1  MaxARD      J  over20
+abl_A2_T_x_MW_class     0 278 25.239  14.627 162.667 167.641 41.506  39.568 | 89s
+               name grouping       novelty    N    AARD  MedARD    CVaR1    MaxARD        J  over20  coverage
+abl_A2_T_x_MW_class     pair           NaN 1486 287.570  48.803 13258.76 32485.695 1613.446  74.428       1.0
+abl_A2_T_x_MW_class     pair   known_parts  999 118.671  47.495      NaN       NaN      NaN     NaN       NaN
+abl_A2_T_x_MW_class     pair new_component  487 634.040  51.733      NaN       NaN      NaN     NaN       NaN | 447s
+                 name  seed   N  AARD  MedARD  CVaR1  MaxARD      J  over20
+abl_A4_plus_Mordred2D     0 278 6.585   2.688 57.062  73.499 12.291   6.475 | 92s
+                 name grouping       novelty    N    AARD  MedARD    CVaR1   MaxARD       J  over20  coverage
+abl_A4_plus_Mordred2D     pair           NaN 1486  92.892  27.500 4599.694 16061.84 552.862   58.95       1.0
+abl_A4_plus_Mordred2D     pair   known_parts  999  44.908  26.518      NaN      NaN     NaN     NaN       NaN
+abl_A4_plus_Mordred2D     pair new_component  487 191.324  29.472      NaN      NaN     NaN     NaN       NaN | 550s
+               name  seed   N  AARD  MedARD  CVaR1  MaxARD     J  over20
+abl_A7_full_plus_3D     0 278  5.33   3.087 34.367  43.215 8.767   5.036 | 130s
+               name grouping       novelty    N   AARD  MedARD    CVaR1   MaxARD       J  over20  coverage
+abl_A7_full_plus_3D     pair           NaN 1486 60.693  25.032 1232.297 3095.752 183.923  56.326       1.0
+abl_A7_full_plus_3D     pair   known_parts  999 55.634  23.391      NaN      NaN     NaN     NaN       NaN
+abl_A7_full_plus_3D     pair new_component  487 71.072  27.409      NaN      NaN     NaN     NaN       NaN | 614s
+== done 22:04:10

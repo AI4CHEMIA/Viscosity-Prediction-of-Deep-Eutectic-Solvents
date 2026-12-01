@@ -1,0 +1,23 @@
+{
+ "known_parts": {
+  "model": "TS+CR",
+  "shift": -0.027516,
+  "robust_sd": 0.230515,
+  "oof_AARD": 28.4093,
+  "N": 561
+ },
+ "new_comp": {
+  "model": "CR-TS-MLP",
+  "shift": -0.023624,
+  "robust_sd": 0.119079,
+  "oof_AARD": 13.7451,
+  "N": 748
+ },
+ "new_component": {
+  "model": "TS-MLP",
+  "shift": -0.086143,
+  "robust_sd": 0.365444,
+  "oof_AARD": 52.4066,
+  "N": 177
+ }
+}

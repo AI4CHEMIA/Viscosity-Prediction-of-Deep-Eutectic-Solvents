@@ -1,0 +1,15 @@
+    name grouping       novelty    N   AARD  MedARD   CVaR1   MaxARD      J  over20  coverage
+ts_final  mixture           NaN 1486 28.197  13.630 405.817 1554.575 68.779  37.079       1.0
+ts_final  mixture      new_comp  748 20.946   9.725     NaN      NaN    NaN     NaN       NaN
+ts_final  mixture   known_parts  561 29.336  15.893     NaN      NaN    NaN     NaN       NaN
+ts_final  mixture new_component  177 55.230  24.958     NaN      NaN    NaN     NaN       NaN | 587s
+    name grouping       novelty    N    AARD  MedARD   CVaR1   MaxARD       J  over20  coverage
+cr_final  mixture           NaN 1486  30.675  11.283 966.637 4939.439 127.338  32.773       1.0
+cr_final  mixture      new_comp  748  14.004   7.975     NaN      NaN     NaN     NaN       NaN
+cr_final  mixture   known_parts  561  30.634  16.845     NaN      NaN     NaN     NaN       NaN
+cr_final  mixture new_component  177 101.253  20.658     NaN      NaN     NaN     NaN       NaN | 261s
+     name grouping       novelty    N   AARD  MedARD   CVaR1   MaxARD      J  over20  coverage
+cat_final  mixture           NaN 1486 31.574  16.015 465.626 2006.226 78.137  42.328       1.0
+cat_final  mixture      new_comp  748 23.530  12.483     NaN      NaN    NaN     NaN       NaN
+cat_final  mixture   known_parts  561 36.653  22.090     NaN      NaN    NaN     NaN       NaN
+cat_final  mixture new_component  177 49.473  33.103     NaN      NaN    NaN     NaN       NaN | 181s

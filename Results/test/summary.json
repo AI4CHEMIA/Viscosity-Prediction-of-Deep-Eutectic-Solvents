@@ -1,0 +1,112 @@
+{
+  "paired_vs_GC": {
+    "test_complete_743": {
+      "N": 743,
+      "final_AARD": 4.469322369493463,
+      "GC_AARD": 8.639388813774147,
+      "diff": -4.170066444280684,
+      "ci95": [
+        -4.933535594721813,
+        -3.4040018321775163
+      ],
+      "frac_final_better": 0.7415881561238223,
+      "final_max": 94.67156574985836,
+      "GC_max": 33.93788540416021,
+      "final_over30": 7,
+      "GC_over30": 5,
+      "final_over50": 1,
+      "GC_over50": 0,
+      "bootstrap_draws": 20000,
+      "bootstrap_seed": 20261123,
+      "cluster_bootstrap": {
+        "mixture": {
+          "clusters": 242,
+          "ci95": [
+            -4.933535594721813,
+            -3.4040018321775163
+          ]
+        },
+        "pair": {
+          "clusters": 153,
+          "ci95": [
+            -4.98000214769969,
+            -3.343350824285835
+          ]
+        },
+        "source": {
+          "clusters": 63,
+          "ci95": [
+            -5.041619314349579,
+            -3.102841413023055
+          ]
+        }
+      }
+    },
+    "test_retained_737": {
+      "N": 737,
+      "final_AARD": 4.307291788887094,
+      "GC_AARD": 8.624785196132041,
+      "diff": -4.317493407244948,
+      "ci95": [
+        -5.042317451398795,
+        -3.616433744811067
+      ],
+      "frac_final_better": 0.7435549525101763,
+      "final_max": 49.60294245888842,
+      "GC_max": 33.93788540416021,
+      "final_over30": 6,
+      "GC_over30": 5,
+      "final_over50": 0,
+      "GC_over50": 0,
+      "bootstrap_draws": 20000,
+      "bootstrap_seed": 20261123,
+      "cluster_bootstrap": {
+        "mixture": {
+          "clusters": 240,
+          "ci95": [
+            -5.042317451398795,
+            -3.616433744811067
+          ]
+        },
+        "pair": {
+          "clusters": 152,
+          "ci95": [
+            -5.099616595742818,
+            -3.526750013812878
+          ]
+        },
+        "source": {
+          "clusters": 61,
+          "ci95": [
+            -5.153895372417539,
+            -3.3359492168741975
+          ]
+        }
+      }
+    }
+  },
+  "n_test": 743,
+  "n_test_retained": 737,
+  "test_novelty_counts": {
+    "seen_mixture": 731,
+    "new_comp": 11,
+    "known_parts": 1
+  },
+  "GC_published_check": {
+    "training": 8.1184066693008,
+    "test": 8.639388813774147
+  },
+  "EDL_median_epistemic_test": 0.0002386636533366151,
+  "EDL_median_aleatoric_test": 0.003129432484328998,
+  "test_repeated_temperature_matches": {
+    "repeated_temperature": 48,
+    "with_another_source": 45,
+    "same_source_only": 3
+  },
+  "per_mixture_fit_or_gc_diagnostic": {
+    "N": 743,
+    "temperature_fit_N": 731,
+    "AARD": 4.110866710805586,
+    "MaxARD": 49.49826283328546
+  }
+}

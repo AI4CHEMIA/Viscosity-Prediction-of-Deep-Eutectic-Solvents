@@ -1,0 +1,16 @@
+== ablation (worker 2) 21:32:52
+                name  seed   N  AARD  MedARD  CVaR1  MaxARD     J  over20
+abl_A3_plus_GCcounts     0 278 4.875   2.618 34.761   39.33 8.351   3.237 | 90s
+                name grouping       novelty    N   AARD  MedARD   CVaR1  MaxARD       J  over20  coverage
+abl_A3_plus_GCcounts     pair           NaN 1486 53.247  27.079 855.912 2235.44 138.838  59.354       1.0
+abl_A3_plus_GCcounts     pair   known_parts  999 50.084  29.896     NaN     NaN     NaN     NaN       NaN
+abl_A3_plus_GCcounts     pair new_component  487 59.735  16.583     NaN     NaN     NaN     NaN       NaN | 451s
+       name  seed   N  AARD  MedARD  CVaR1  MaxARD     J  over20
+abl_A5_full     0 278 5.172   2.675 32.788  41.462 8.451   3.957 | 91s
+                   name  seed   N  AARD  MedARD  CVaR1  MaxARD     J  over20
+abl_A6_full_minus_class     0 278 5.108   2.531 38.728  45.643 8.981   3.957 | 119s
+                   name grouping       novelty    N   AARD  MedARD    CVaR1   MaxARD       J  over20  coverage
+abl_A6_full_minus_class     pair           NaN 1486 56.568  25.802 1021.848 3084.608 158.753  58.546       1.0
+abl_A6_full_minus_class     pair   known_parts  999 41.591  24.297      NaN      NaN     NaN     NaN       NaN
+abl_A6_full_minus_class     pair new_component  487 87.291  29.270      NaN      NaN     NaN     NaN       NaN | 571s
+== done 21:55:10

@@ -1,0 +1,15 @@
+# Versions used for revision 3 (Python 3.13.18, CPU)
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+scikit-learn==1.9.1
+torch==2.15.0
+xgboost==3.4.1
+catboost==1.2.10
+optuna==5.0.0
+shap==0.54.1
+matplotlib==3.11.2
+openpyxl
+tabulate
+rdkit==2026.9.2
+mordredcommunity==2.0.7

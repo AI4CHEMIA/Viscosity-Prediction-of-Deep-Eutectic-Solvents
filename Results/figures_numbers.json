@@ -1,0 +1,134 @@
+{
+ "Fig2 fit final": {
+  "figure": 2.66,
+  "table": 2.656462481265678
+ },
+ "Fig2 fit GC": {
+  "figure": 8.2,
+  "table": 8.202260089718072
+ },
+ "Fig2 V_rec final": {
+  "figure": 4.38,
+  "table": 4.377877125088376
+ },
+ "Fig2 V_rec GC": {
+  "figure": 7.75,
+  "table": 7.754036410796974
+ },
+ "Fig2 test_complete_743 final": {
+  "figure": 4.47,
+  "table": 4.469322369493463
+ },
+ "Fig2 test_complete_743 GC": {
+  "figure": 8.64,
+  "table": 8.639388813774147
+ },
+ "Fig4 fit EDL": {
+  "figure": 4.87,
+  "table": 4.874617846243271
+ },
+ "Fig4 V_rec EDL": {
+  "figure": 7.09,
+  "table": 7.089627509236119
+ },
+ "Fig4 test_complete_743 EDL": {
+  "figure": 6.52,
+  "table": 6.5166045483403
+ },
+ "FigS2 test_complete_743 RandomForest": {
+  "figure": 17.07,
+  "table": 17.071965154803248
+ },
+ "FigS2 test_complete_743 XGBoost": {
+  "figure": 8.87,
+  "table": 8.871763520182025
+ },
+ "FigS2 test_complete_743 CatBoost": {
+  "figure": 7.5,
+  "table": 7.497022199986076
+ },
+ "FigS2 test_complete_743 Plain-MLP": {
+  "figure": 5.91,
+  "table": 5.913492460150226
+ },
+ "FigS2 test_complete_743 EDL": {
+  "figure": 6.52,
+  "table": 6.5166045483403
+ },
+ "FigS2 test_complete_743 Hetero-ensemble": {
+  "figure": 5.32,
+  "table": 5.321641863195432
+ },
+ "FigS2 test_complete_743 Temperature correlation (per mixture)": {
+  "figure": 4.02,
+  "table": 4.015332576194972
+ },
+ "FigS2 test_complete_743 CR-TS-MLP": {
+  "figure": 5.28,
+  "table": 5.280838219855916
+ },
+ "FigS2 test_complete_743 TS-MLP": {
+  "figure": 4.67,
+  "table": 4.673676757038434
+ },
+ "FigS2 test_complete_743 GC (Yu et al. 2022)": {
+  "figure": 8.64,
+  "table": 8.639388813774147
+ },
+ "FigS2 test_complete_743 CR-TS-MLP-B, memory = fit only (sensitivity)": {
+  "figure": 4.64,
+  "table": 4.643978587284175
+ },
+ "FigS2 test_complete_743 CR-TS-MLP-B (final)": {
+  "figure": 4.47,
+  "table": 4.469322369493463
+ },
+ "FigS2 test_retained_737 RandomForest": {
+  "figure": 16.71,
+  "table": 16.708478299630848
+ },
+ "FigS2 test_retained_737 XGBoost": {
+  "figure": 8.61,
+  "table": 8.613014709328533
+ },
+ "FigS2 test_retained_737 CatBoost": {
+  "figure": 7.22,
+  "table": 7.221378594661395
+ },
+ "FigS2 test_retained_737 Plain-MLP": {
+  "figure": 5.74,
+  "table": 5.739586082081688
+ },
+ "FigS2 test_retained_737 EDL": {
+  "figure": 6.29,
+  "table": 6.294705985183613
+ },
+ "FigS2 test_retained_737 Hetero-ensemble": {
+  "figure": 5.13,
+  "table": 5.132753718736224
+ },
+ "FigS2 test_retained_737 Temperature correlation (per mixture)": {
+  "figure": 3.94,
+  "table": 3.942282430837558
+ },
+ "FigS2 test_retained_737 CR-TS-MLP": {
+  "figure": 5.14,
+  "table": 5.137312533744383
+ },
+ "FigS2 test_retained_737 TS-MLP": {
+  "figure": 4.5,
+  "table": 4.498631383882081
+ },
+ "FigS2 test_retained_737 GC (Yu et al. 2022)": {
+  "figure": 8.62,
+  "table": 8.624785196132041
+ },
+ "FigS2 test_retained_737 CR-TS-MLP-B, memory = fit only (sensitivity)": {
+  "figure": 4.48,
+  "table": 4.4801602328947805
+ },
+ "FigS2 test_retained_737 CR-TS-MLP-B (final)": {
+  "figure": 4.31,
+  "table": 4.307291788887095
+ }
+}

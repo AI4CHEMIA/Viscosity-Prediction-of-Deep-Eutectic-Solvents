@@ -1,0 +1,2 @@
+    name  seed   N   AARD  MedARD   CVaR1  MaxARD      J  over20
+xgb_v2hp     0 278 12.896   6.528 172.003  183.83 30.096  19.065 | 5s

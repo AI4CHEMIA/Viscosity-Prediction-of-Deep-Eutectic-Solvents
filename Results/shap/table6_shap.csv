@@ -1,0 +1,12 @@
+rank,feature,display,category,description,mean_abs_shap,mean_shap,spearman_value_vs_shap
+1,T_K,Temperature,Experimental condition,Temperature (K),0.7564182135052979,-0.05784616954252124,-0.9931527020444634
+2,x_HBA,x_HBA,Composition,Mole fraction of the HBA,0.440811556644112,0.12430674761968839,0.8418356238299559
+3,MW_HBA,MW_HBA,Molecular weight,Molar mass of the HBA (RDKit; polymer: reported average),0.242705689399736,-0.038763531473465264,0.8106288290179923
+4,hbd_TopoPSA(NO),TopoPSA(NO)_HBD,TopoPSA,topological polar surface area (use only nitrogen and oxygen) (HBD),0.17181407492204745,-0.024845924988316257,0.8129931336291083
+5,gcA_nr_00,n[-CH3]_HBA,Group-contribution count,Number of non-ring group '-CH3' in the HBA (Yu et al. decomposition),0.1583951409430774,0.028429071068665508,-0.8934481107054809
+6,hbd_ATSC1c,ATSC1c_HBD,Autocorrelation,centered moreau-broto autocorrelation of lag 1 weighted by gasteiger charge (HBD),0.13839821209997172,0.0206183218426886,-0.9144753909446132
+7,hbd_ATSC1m,ATSC1m_HBD,Autocorrelation,centered moreau-broto autocorrelation of lag 1 weighted by mass (HBD),0.13727418122766538,-0.04802186727104708,-0.9254287579141712
+8,gcA_nr_20,n[>N<+/>N-]_HBA,Group-contribution count,Number of non-ring group '>N<+/>N-' in the HBA (Yu et al. decomposition),0.13592725372314454,-0.015826911002397536,0.8255893257318423
+9,gcD_nr_02,n[>CH-]_HBD,Group-contribution count,Number of non-ring group '>CH-' in the HBD (Yu et al. decomposition),0.11344794455743977,-0.031192848055477954,0.7935225187535251
+10,hbd_ATSC0c,ATSC0c_HBD,Autocorrelation,centered moreau-broto autocorrelation of lag 0 weighted by gasteiger charge (HBD),0.11317111756984377,-0.003163990797882434,0.9403294960038828
+11,hba_SMR_VSA1,SMR_VSA1_HBA,MoeType,MOE MR VSA Descriptor 1 (-inf < x <  1.29) (HBA),0.10595318874453369,-0.05893814487643249,0.8821040741551657

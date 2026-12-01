@@ -1,0 +1,7 @@
+EDL lambda=0.001 {'NLL': -1.0368, 'CRPS': 0.0484, 'miscal_area': 0.0157, 'cov90': 0.8633, 'cov95': 0.8993, 'spearman_var_abs_err': 0.4128, 'AARD': 7.0896, 'J': 18.5959}
+EDL lambda=0.01 {'NLL': -1.0318, 'CRPS': 0.0512, 'miscal_area': 0.0282, 'cov90': 0.8921, 'cov95': 0.9209, 'spearman_var_abs_err': 0.4278, 'AARD': 7.2902, 'J': 18.6894}
+EDL lambda=0.1 {'NLL': -1.145, 'CRPS': 0.0512, 'miscal_area': 0.0156, 'cov90': 0.8885, 'cov95': 0.9245, 'spearman_var_abs_err': 0.5159, 'AARD': 7.4368, 'J': 18.4032}
+Heteroscedastic deep ensemble (5) {'NLL': -1.0429, 'CRPS': 0.0412, 'miscal_area': 0.0989, 'cov90': 0.9029, 'cov95': 0.9353, 'spearman_var_abs_err': 0.5413, 'AARD': 5.5112, 'J': 10.2372}
+Deep ensemble of TS-MLP (3), spread only {'NLL': 1958.6372, 'CRPS': 0.0438, 'miscal_area': 0.3364, 'cov90': 0.3201, 'cov95': 0.3561, 'spearman_var_abs_err': 0.0976, 'AARD': 4.7489, 'J': 7.997}
+Deep ensemble of CR-TS-MLP (3), spread only {'NLL': 91.6039, 'CRPS': 0.0456, 'miscal_area': 0.336, 'cov90': 0.3129, 'cov95': 0.3561, 'spearman_var_abs_err': 0.094, 'AARD': 4.9637, 'J': 7.6541}
+CR-TS-MLP-B: Bayesian mixture update (posterior predictive) {'NLL': -0.5248, 'CRPS': 0.0358, 'miscal_area': 0.0714, 'cov90': 0.7338, 'cov95': 0.777, 'spearman_var_abs_err': 0.1387, 'AARD': 4.3698, 'J': 7.1644}

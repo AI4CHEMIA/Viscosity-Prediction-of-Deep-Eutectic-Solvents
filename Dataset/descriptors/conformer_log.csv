@@ -1,0 +1,112 @@
+name,conformer_status,seed,random_coords
+Acetamide,embedded+UFF,42,False
+Acetylcholine chloride,embedded+UFF,42,False
+Allyltriphenylphosphonium bromide,embedded+UFF,42,False
+Ammonium thiocyanate,embedded+UFF,42,False
+Atropine,embedded+UFF,42,False
+Benzyldimethyl(2-hydroxyethyl)ammonium chloride,embedded+UFF,42,False
+Benzyltriethylammonium chloride,embedded+UFF,42,False
+Benzyltrimethylammonium chloride,embedded+UFF,42,False
+Benzyltriphenylphosphonium chloride,embedded+UFF,42,False
+Benzyltripropylammonium chloride,embedded+UFF,42,False
+Betaine,embedded+UFF,42,False
+Choline chloride,embedded+UFF,42,False
+Chromic chloride hexahydrate,embedded+UFF,42,False
+DL-menthol,embedded+UFF,42,False
+Decanoic acid,embedded+UFF,42,False
+Decyltrimethylammonium bromide,embedded+UFF,42,False
+Dodecyltrimethylammonium bromide,embedded+UFF,42,False
+Imidazole,embedded+UFF,42,False
+L-carnitine,embedded+UFF,42,False
+L-menthol,embedded+UFF,42,False
+L-proline,embedded+UFF,42,False
+Lidocaine,embedded+UFF,42,False
+Methyltrioctylammonium bromide,embedded+UFF,42,False
+Methyltrioctylammonium chloride,embedded+UFF,42,False
+Methyltriphenylphosphonium bromide,embedded+UFF,42,False
+"N,N-diethylethanolammonium chloride",embedded+UFF,42,False
+Nonanoic acid,embedded+UFF,42,False
+Octanoic acid,embedded+UFF,42,False
+Potassium carbonate,embedded+UFF,42,False
+Sodium dodecanoate,embedded+UFF,42,False
+Tetrabutylammonium bromide,embedded+UFF,42,False
+Tetrabutylammonium chloride,embedded+UFF,42,False
+Tetrabutylphosphonium bromide,embedded+UFF,42,False
+Tetradecyl-trimethylammonium bromide,embedded+UFF,42,False
+Tetraethylammonium bromide,embedded+UFF,42,False
+Tetraethylammonium chloride,embedded+UFF,42,False
+Tetraethylammonium p-toluenesulfonate,embedded+UFF,42,False
+Tetraheptylammonium chloride,embedded+UFF,42,False
+Tetrahexylammonium bromide,embedded+UFF,42,False
+Tetramethylammonium chloride,embedded+UFF,42,False
+Tetraoctylammonium bromide,embedded+UFF,42,True
+Tetraoctylammonium chloride,embedded+UFF,42,True
+Tetrapropylammonium bromide,embedded+UFF,42,False
+Tetrapropylammonium chloride,embedded+UFF,42,False
+Thymol,embedded+UFF,42,False
+Triethanolamine,embedded+UFF,42,False
+Triethylmethylammonium chloride,embedded+UFF,42,False
+Trioctylphosphine oxide,embedded+UFF,42,False
+Zinc chloride,embedded+UFF,42,False
+"1,2,4-Triazole",embedded+UFF,42,False
+"1,2-Butanediol",embedded+UFF,42,False
+"1,2-Decanediol",embedded+UFF,42,False
+"1,2-Propanediol",embedded+UFF,42,False
+"1,3-Propanediol",embedded+UFF,42,False
+"1,4-Butanediol",embedded+UFF,42,False
+1-Napthol,embedded+UFF,42,False
+1-Tetradecanol,embedded+UFF,42,False
+10-Undecylenic acid,embedded+UFF,42,False
+"2,2,2-Trifluoroacetamide",embedded+UFF,42,False
+"2,3-Butanediol",embedded+UFF,42,False
+2-Methoxyphenol,embedded+UFF,42,False
+3-Methoxyphenol,embedded+UFF,42,False
+4-Methoxyphenol,embedded+UFF,42,False
+Acetic acid,embedded+UFF,42,False
+Benzoic acid,embedded+UFF,42,False
+Caprolactam,embedded+UFF,42,False
+Coumarin,embedded+UFF,42,False
+D-camphor,embedded+UFF,42,False
+D-fructose,embedded+UFF,42,False
+D-glucose,embedded+UFF,42,False
+D-mannose,embedded+UFF,42,False
+D-ribose,embedded+UFF,42,False
+D-sorbitol,embedded+UFF,42,False
+D-xylose,embedded+UFF,42,False
+DL-camphor,embedded+UFF,42,False
+DL-lactic acid,embedded+UFF,42,False
+DL-xylitol,embedded+UFF,42,False
+Dodecanoic acid,embedded+UFF,42,False
+Diethylene glycol,embedded+UFF,42,False
+Ethanolamine,embedded+UFF,42,False
+Ethylene glycol,embedded+UFF,42,False
+Ethylparaben,embedded+UFF,42,False
+Glutaric acid,embedded+UFF,42,False
+Glycerol,embedded+UFF,42,False
+Glycolic acid,embedded+UFF,42,False
+Guanidine isothiocyanate,embedded+UFF,42,False
+Hexadecanoic acid,embedded+UFF,42,False
+Hexafluoroisopropanol,embedded+UFF,42,False
+Ibuprofen,embedded+UFF,42,False
+L-arginine,embedded+UFF,42,False
+L-aspartic acid,embedded+UFF,42,False
+L-borneol,embedded+UFF,42,False
+L-glutamic acid,embedded+UFF,42,False
+L-lactic acid,embedded+UFF,42,False
+Levulinic acid,embedded+UFF,42,False
+Malonic acid,embedded+UFF,42,False
+Octadecanoic acid,embedded+UFF,42,False
+Oleic acid,embedded+UFF,42,False
+P-chlorophenol,embedded+UFF,42,False
+P-cresol,embedded+UFF,42,False
+Phenol,embedded+UFF,42,False
+Phenylacetic acid,embedded+UFF,42,False
+Polyethylene glycol,embedded+UFF,42,False
+Propionic acid,embedded+UFF,42,False
+Pyruvic acid,embedded+UFF,42,False
+Tetradecanoic acid,embedded+UFF,42,False
+Tetraethylene glycol,embedded+UFF,42,False
+Tetrazole,embedded+UFF,42,False
+Trans-sobrerol,embedded+UFF,42,False
+Triethylene glycol,embedded+UFF,42,False
+Urea,embedded+UFF,42,False

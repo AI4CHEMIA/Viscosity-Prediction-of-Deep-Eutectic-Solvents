@@ -1,0 +1,10 @@
+      name seed   N  AARD  MedARD  CVaR1  MaxARD     J  over20
+verify_t23    1 278 4.892   2.422 33.034  46.271 8.195   3.957
+verify_t23    2 278 4.806   2.224 35.449  49.599 8.350   3.597
+verify_t23    3 278 4.963   2.150 34.399  48.175 8.403   3.957
+verify_t23  ens 278 4.775   1.993 34.295  48.009 8.205   2.878 | 376s
+         name seed   N  AARD  MedARD  CVaR1  MaxARD     J  over20
+verify_manual    1 278 5.020   2.372 34.381  43.708 8.458   4.317
+verify_manual    2 278 4.900   2.434 36.800  49.478 8.580   3.597
+verify_manual    3 278 5.016   2.544 36.029  38.419 8.619   3.597
+verify_manual  ens 278 4.908   2.102 35.071  43.798 8.415   4.317 | 165s

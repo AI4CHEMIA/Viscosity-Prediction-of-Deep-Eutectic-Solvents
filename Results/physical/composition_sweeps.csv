@@ -1,0 +1,217 @@
+model,pair,x_min,x_max,T,n_compositions,interior_extrema,roughness
+TS-MLP,Acetamide | Guanidine isothiocyanate,0.667,0.8,318.15,3,1,0.0004429817199707031
+CR-TS-MLP,Acetamide | Guanidine isothiocyanate,0.667,0.8,318.15,3,0,2.384185791015625e-05
+Plain-MLP,Acetamide | Guanidine isothiocyanate,0.667,0.8,318.15,3,0,0.00023221969604492188
+XGBoost,Acetamide | Guanidine isothiocyanate,0.667,0.8,318.15,3,0,0.07791733741760254
+TS-MLP,Acetylcholine chloride | Imidazole,0.333,0.45,333.15,3,0,0.002341747283935547
+CR-TS-MLP,Acetylcholine chloride | Imidazole,0.333,0.45,333.15,3,0,8.153915405273438e-05
+Plain-MLP,Acetylcholine chloride | Imidazole,0.333,0.45,333.15,3,0,0.0012750625610351562
+XGBoost,Acetylcholine chloride | Imidazole,0.333,0.45,333.15,3,0,0.5586996078491211
+TS-MLP,Allyltriphenylphosphonium bromide | Diethylene glycol,0.059,0.2,318.15,3,0,0.0007722377777099609
+CR-TS-MLP,Allyltriphenylphosphonium bromide | Diethylene glycol,0.059,0.2,318.15,3,0,2.9325485229492188e-05
+Plain-MLP,Allyltriphenylphosphonium bromide | Diethylene glycol,0.059,0.2,318.15,3,0,0.002560138702392578
+XGBoost,Allyltriphenylphosphonium bromide | Diethylene glycol,0.059,0.2,318.15,3,0,0.22951126098632812
+TS-MLP,Allyltriphenylphosphonium bromide | Triethylene glycol,0.059,0.2,318.15,3,0,0.0005502700805664062
+CR-TS-MLP,Allyltriphenylphosphonium bromide | Triethylene glycol,0.059,0.2,318.15,3,0,3.2901763916015625e-05
+Plain-MLP,Allyltriphenylphosphonium bromide | Triethylene glycol,0.059,0.2,318.15,3,0,0.0019960403442382812
+XGBoost,Allyltriphenylphosphonium bromide | Triethylene glycol,0.059,0.2,318.15,3,0,0.18622136116027832
+TS-MLP,Benzyltripropylammonium chloride | Glycerol,0.15,0.25,313.15,2,0,0.0003647804260253906
+CR-TS-MLP,Benzyltripropylammonium chloride | Glycerol,0.15,0.25,313.15,2,0,0.00010061264038085938
+Plain-MLP,Benzyltripropylammonium chloride | Glycerol,0.15,0.25,313.15,2,0,0.0003561973571777344
+XGBoost,Benzyltripropylammonium chloride | Glycerol,0.15,0.25,313.15,2,2,0.10021495819091797
+TS-MLP,Benzyltripropylammonium chloride | Phenol,0.25,0.35,318.15,2,0,0.0003380775451660156
+CR-TS-MLP,Benzyltripropylammonium chloride | Phenol,0.25,0.35,318.15,2,0,3.1948089599609375e-05
+Plain-MLP,Benzyltripropylammonium chloride | Phenol,0.25,0.35,318.15,2,0,0.0005037784576416016
+XGBoost,Benzyltripropylammonium chloride | Phenol,0.25,0.35,318.15,2,0,0.2463850975036621
+TS-MLP,Betaine | DL-lactic acid,0.16,0.333,318.15,2,0,0.0015196800231933594
+CR-TS-MLP,Betaine | DL-lactic acid,0.16,0.333,318.15,2,0,0.00021791458129882812
+Plain-MLP,Betaine | DL-lactic acid,0.16,0.333,318.15,2,0,0.0034418106079101562
+XGBoost,Betaine | DL-lactic acid,0.16,0.333,318.15,2,0,0.3129849433898926
+TS-MLP,"Choline chloride | 1,2-Butanediol",0.05,0.2,303.15,4,0,0.00017881393432617188
+CR-TS-MLP,"Choline chloride | 1,2-Butanediol",0.05,0.2,303.15,4,0,6.771087646484375e-05
+Plain-MLP,"Choline chloride | 1,2-Butanediol",0.05,0.2,303.15,4,0,0.0007264614105224609
+XGBoost,"Choline chloride | 1,2-Butanediol",0.05,0.2,303.15,4,2,0.07068324089050293
+TS-MLP,"Choline chloride | 1,2-Propanediol",0.14,0.25,303.15,4,0,0.00018644332885742188
+CR-TS-MLP,"Choline chloride | 1,2-Propanediol",0.14,0.25,303.15,4,0,3.528594970703125e-05
+Plain-MLP,"Choline chloride | 1,2-Propanediol",0.14,0.25,303.15,4,0,0.0003428459167480469
+XGBoost,"Choline chloride | 1,2-Propanediol",0.14,0.25,303.15,4,0,0.08194375038146973
+TS-MLP,"Choline chloride | 1,3-Propanediol",0.14,0.25,318.15,4,0,0.0005164146423339844
+CR-TS-MLP,"Choline chloride | 1,3-Propanediol",0.14,0.25,318.15,4,0,2.3603439331054688e-05
+Plain-MLP,"Choline chloride | 1,3-Propanediol",0.14,0.25,318.15,4,0,0.0005869865417480469
+XGBoost,"Choline chloride | 1,3-Propanediol",0.14,0.25,318.15,4,0,0.07384777069091797
+TS-MLP,"Choline chloride | 1,4-Butanediol",0.05,0.25,308.15,7,0,0.002068042755126953
+CR-TS-MLP,"Choline chloride | 1,4-Butanediol",0.05,0.25,308.15,7,0,6.556510925292969e-05
+Plain-MLP,"Choline chloride | 1,4-Butanediol",0.05,0.25,308.15,7,0,0.0018138885498046875
+XGBoost,"Choline chloride | 1,4-Butanediol",0.05,0.25,308.15,7,4,0.14464306831359863
+TS-MLP,"Choline chloride | 2,3-Butanediol",0.2,0.25,313.15,2,0,8.392333984375e-05
+CR-TS-MLP,"Choline chloride | 2,3-Butanediol",0.2,0.25,313.15,2,0,7.62939453125e-06
+Plain-MLP,"Choline chloride | 2,3-Butanediol",0.2,0.25,313.15,2,0,0.00016999244689941406
+XGBoost,"Choline chloride | 2,3-Butanediol",0.2,0.25,313.15,2,0,0.09064126014709473
+TS-MLP,Choline chloride | D-fructose,0.5,0.714,330.65,4,0,0.003966331481933594
+CR-TS-MLP,Choline chloride | D-fructose,0.5,0.714,330.65,4,0,0.0009207725524902344
+Plain-MLP,Choline chloride | D-fructose,0.5,0.714,330.65,4,0,0.0044155120849609375
+XGBoost,Choline chloride | D-fructose,0.5,0.714,330.65,4,0,1.2253103256225586
+TS-MLP,Choline chloride | D-glucose,0.5,0.81,315.65,4,1,0.0031447410583496094
+CR-TS-MLP,Choline chloride | D-glucose,0.5,0.81,315.65,4,1,0.002032756805419922
+Plain-MLP,Choline chloride | D-glucose,0.5,0.81,315.65,4,0,0.0026569366455078125
+XGBoost,Choline chloride | D-glucose,0.5,0.81,315.65,4,0,0.846674919128418
+TS-MLP,Choline chloride | Ethylene glycol,0.14,0.333,318.15,5,0,0.0007495880126953125
+CR-TS-MLP,Choline chloride | Ethylene glycol,0.14,0.333,318.15,5,0,0.00020551681518554688
+Plain-MLP,Choline chloride | Ethylene glycol,0.14,0.333,318.15,5,0,0.0012824535369873047
+XGBoost,Choline chloride | Ethylene glycol,0.14,0.333,318.15,5,0,0.21546339988708496
+TS-MLP,Choline chloride | Glycerol,0.05,0.333,308.15,7,4,0.0079803466796875
+CR-TS-MLP,Choline chloride | Glycerol,0.05,0.333,308.15,7,0,0.000347137451171875
+Plain-MLP,Choline chloride | Glycerol,0.05,0.333,308.15,7,2,0.012974739074707031
+XGBoost,Choline chloride | Glycerol,0.05,0.333,308.15,7,2,0.11371469497680664
+TS-MLP,Choline chloride | Malonic acid,0.333,0.667,323.075,3,1,0.0034694671630859375
+CR-TS-MLP,Choline chloride | Malonic acid,0.333,0.667,323.075,3,1,0.0007061958312988281
+Plain-MLP,Choline chloride | Malonic acid,0.333,0.667,323.075,3,1,0.0049076080322265625
+XGBoost,Choline chloride | Malonic acid,0.333,0.667,323.075,3,0,0.3601861000061035
+TS-MLP,Choline chloride | Phenol,0.14,0.333,308.15,5,0,0.0019583702087402344
+CR-TS-MLP,Choline chloride | Phenol,0.14,0.333,308.15,5,0,0.00044155120849609375
+Plain-MLP,Choline chloride | Phenol,0.14,0.333,308.15,5,0,0.005620002746582031
+XGBoost,Choline chloride | Phenol,0.14,0.333,308.15,5,0,0.3267185688018799
+TS-MLP,Choline chloride | Triethylene glycol,0.14,0.25,328.15,4,0,0.0006587505340576172
+CR-TS-MLP,Choline chloride | Triethylene glycol,0.14,0.25,328.15,4,0,2.002716064453125e-05
+Plain-MLP,Choline chloride | Triethylene glycol,0.14,0.25,328.15,4,0,0.0005626678466796875
+XGBoost,Choline chloride | Triethylene glycol,0.14,0.25,328.15,4,1,0.09784388542175293
+TS-MLP,Choline chloride | Urea,0.29,0.4,325.575,3,1,0.00030612945556640625
+CR-TS-MLP,Choline chloride | Urea,0.29,0.4,325.575,3,1,4.9114227294921875e-05
+Plain-MLP,Choline chloride | Urea,0.29,0.4,325.575,3,0,0.0003910064697265625
+XGBoost,Choline chloride | Urea,0.29,0.4,325.575,3,0,0.24873924255371094
+TS-MLP,Chromic chloride hexahydrate | Choline chloride,0.5,0.71,320.65,4,0,0.0009002685546875
+CR-TS-MLP,Chromic chloride hexahydrate | Choline chloride,0.5,0.71,320.65,4,0,0.00019025802612304688
+Plain-MLP,Chromic chloride hexahydrate | Choline chloride,0.5,0.71,320.65,4,0,0.0006394386291503906
+XGBoost,Chromic chloride hexahydrate | Choline chloride,0.5,0.71,320.65,4,0,0.4147791862487793
+TS-MLP,DL-menthol | Decanoic acid,0.5,0.667,303.15,2,0,0.00023365020751953125
+CR-TS-MLP,DL-menthol | Decanoic acid,0.5,0.667,303.15,2,0,3.0517578125e-05
+Plain-MLP,DL-menthol | Decanoic acid,0.5,0.667,303.15,2,1,0.0007431507110595703
+XGBoost,DL-menthol | Decanoic acid,0.5,0.667,303.15,2,0,0.04752230644226074
+TS-MLP,DL-menthol | Octanoic acid,0.25,0.75,333.15,5,1,0.004542827606201172
+CR-TS-MLP,DL-menthol | Octanoic acid,0.25,0.75,333.15,5,1,0.0006883144378662109
+Plain-MLP,DL-menthol | Octanoic acid,0.25,0.75,333.15,5,1,0.0022170543670654297
+XGBoost,DL-menthol | Octanoic acid,0.25,0.75,333.15,5,3,0.09855425357818604
+TS-MLP,L-carnitine | Hexafluoroisopropanol,0.25,0.333,298.15,3,0,5.4836273193359375e-05
+CR-TS-MLP,L-carnitine | Hexafluoroisopropanol,0.25,0.333,298.15,3,0,6.008148193359375e-05
+Plain-MLP,L-carnitine | Hexafluoroisopropanol,0.25,0.333,298.15,3,0,0.0006461143493652344
+XGBoost,L-carnitine | Hexafluoroisopropanol,0.25,0.333,298.15,3,0,0.14183616638183594
+TS-MLP,L-menthol | Dodecanoic acid,0.667,0.75,330.575,2,2,5.805492401123047e-05
+CR-TS-MLP,L-menthol | Dodecanoic acid,0.667,0.75,330.575,2,0,6.556510925292969e-06
+Plain-MLP,L-menthol | Dodecanoic acid,0.667,0.75,330.575,2,1,4.315376281738281e-05
+XGBoost,L-menthol | Dodecanoic acid,0.667,0.75,330.575,2,0,0.022173643112182617
+TS-MLP,L-menthol | Thymol,0.5,0.67,325.65,2,0,0.00010037422180175781
+CR-TS-MLP,L-menthol | Thymol,0.5,0.67,325.65,2,0,3.170967102050781e-05
+Plain-MLP,L-menthol | Thymol,0.5,0.67,325.65,2,0,9.834766387939453e-05
+XGBoost,L-menthol | Thymol,0.5,0.67,325.65,2,1,0.031089186668395996
+TS-MLP,Lidocaine | Decanoic acid,0.2,0.333,308.15,3,1,0.0024428367614746094
+CR-TS-MLP,Lidocaine | Decanoic acid,0.2,0.333,308.15,3,1,0.00019979476928710938
+Plain-MLP,Lidocaine | Decanoic acid,0.2,0.333,308.15,3,1,0.0017809867858886719
+XGBoost,Lidocaine | Decanoic acid,0.2,0.333,308.15,3,1,0.12648439407348633
+TS-MLP,Lidocaine | Thymol,0.5,0.667,308.15,3,0,0.0004391670227050781
+CR-TS-MLP,Lidocaine | Thymol,0.5,0.667,308.15,3,0,4.8160552978515625e-05
+Plain-MLP,Lidocaine | Thymol,0.5,0.667,308.15,3,3,0.0002696514129638672
+XGBoost,Lidocaine | Thymol,0.5,0.667,308.15,3,0,0.0329592227935791
+TS-MLP,Methyltriphenylphosphonium bromide | Ethylene glycol,0.2,0.25,318.15,2,0,8.463859558105469e-05
+CR-TS-MLP,Methyltriphenylphosphonium bromide | Ethylene glycol,0.2,0.25,318.15,2,0,2.1457672119140625e-06
+Plain-MLP,Methyltriphenylphosphonium bromide | Ethylene glycol,0.2,0.25,318.15,2,0,0.00040531158447265625
+XGBoost,Methyltriphenylphosphonium bromide | Ethylene glycol,0.2,0.25,318.15,2,0,0.09931206703186035
+TS-MLP,Methyltriphenylphosphonium bromide | Glycerol,0.2,0.36,323.15,2,0,0.0015597343444824219
+CR-TS-MLP,Methyltriphenylphosphonium bromide | Glycerol,0.2,0.36,323.15,2,0,8.249282836914062e-05
+Plain-MLP,Methyltriphenylphosphonium bromide | Glycerol,0.2,0.36,323.15,2,0,0.0005812644958496094
+XGBoost,Methyltriphenylphosphonium bromide | Glycerol,0.2,0.36,323.15,2,1,0.34993696212768555
+TS-MLP,Methyltriphenylphosphonium bromide | Levulinic acid,0.2,0.25,308.15,2,0,0.0002532005310058594
+CR-TS-MLP,Methyltriphenylphosphonium bromide | Levulinic acid,0.2,0.25,308.15,2,0,9.059906005859375e-06
+Plain-MLP,Methyltriphenylphosphonium bromide | Levulinic acid,0.2,0.25,308.15,2,0,0.0005440711975097656
+XGBoost,Methyltriphenylphosphonium bromide | Levulinic acid,0.2,0.25,308.15,2,0,0.1053166389465332
+TS-MLP,Potassium carbonate | Ethylene glycol,0.11,0.14,318.15,3,0,0.0002636909484863281
+CR-TS-MLP,Potassium carbonate | Ethylene glycol,0.11,0.14,318.15,3,0,1.9311904907226562e-05
+Plain-MLP,Potassium carbonate | Ethylene glycol,0.11,0.14,318.15,3,0,0.0001423358917236328
+XGBoost,Potassium carbonate | Ethylene glycol,0.11,0.14,318.15,3,0,0.24883532524108887
+TS-MLP,Potassium carbonate | Glycerol,0.143,0.2,313.15,3,0,0.0014476776123046875
+CR-TS-MLP,Potassium carbonate | Glycerol,0.143,0.2,313.15,3,0,4.291534423828125e-05
+Plain-MLP,Potassium carbonate | Glycerol,0.143,0.2,313.15,3,0,0.0006999969482421875
+XGBoost,Potassium carbonate | Glycerol,0.143,0.2,313.15,3,0,0.4251241683959961
+TS-MLP,Tetrabutylammonium bromide | Ethanolamine,0.125,0.14,313.15,2,0,3.5762786865234375e-06
+CR-TS-MLP,Tetrabutylammonium bromide | Ethanolamine,0.125,0.14,313.15,2,0,2.6226043701171875e-06
+Plain-MLP,Tetrabutylammonium bromide | Ethanolamine,0.125,0.14,313.15,2,0,1.71661376953125e-05
+XGBoost,Tetrabutylammonium bromide | Ethanolamine,0.125,0.14,313.15,2,0,0.05739092826843262
+TS-MLP,Tetrabutylammonium bromide | Levulinic acid,0.2,0.25,308.15,2,0,9.584426879882812e-05
+CR-TS-MLP,Tetrabutylammonium bromide | Levulinic acid,0.2,0.25,308.15,2,0,1.2874603271484375e-05
+Plain-MLP,Tetrabutylammonium bromide | Levulinic acid,0.2,0.25,308.15,2,0,0.0003218650817871094
+XGBoost,Tetrabutylammonium bromide | Levulinic acid,0.2,0.25,308.15,2,0,0.1643524169921875
+TS-MLP,Tetrabutylammonium chloride | Ethylene glycol,0.2,0.333,313.15,3,0,0.0004169940948486328
+CR-TS-MLP,Tetrabutylammonium chloride | Ethylene glycol,0.2,0.333,313.15,3,0,2.3603439331054688e-05
+Plain-MLP,Tetrabutylammonium chloride | Ethylene glycol,0.2,0.333,313.15,3,0,0.00039386749267578125
+XGBoost,Tetrabutylammonium chloride | Ethylene glycol,0.2,0.333,313.15,3,0,0.3139643669128418
+TS-MLP,Tetrabutylammonium chloride | Glycerol,0.17,0.25,315.65,3,0,0.0004696846008300781
+CR-TS-MLP,Tetrabutylammonium chloride | Glycerol,0.17,0.25,315.65,3,0,7.62939453125e-06
+Plain-MLP,Tetrabutylammonium chloride | Glycerol,0.17,0.25,315.65,3,0,0.00039196014404296875
+XGBoost,Tetrabutylammonium chloride | Glycerol,0.17,0.25,315.65,3,0,0.10708189010620117
+TS-MLP,Tetrabutylammonium chloride | L-arginine,0.857,0.889,328.15,3,0,1.0013580322265625e-05
+CR-TS-MLP,Tetrabutylammonium chloride | L-arginine,0.857,0.889,328.15,3,0,3.4809112548828125e-05
+Plain-MLP,Tetrabutylammonium chloride | L-arginine,0.857,0.889,328.15,3,0,6.628036499023438e-05
+XGBoost,Tetrabutylammonium chloride | L-arginine,0.857,0.889,328.15,3,0,0.38713550567626953
+TS-MLP,Tetrabutylammonium chloride | L-aspartic acid,0.9,0.917,313.15,3,0,7.43865966796875e-05
+CR-TS-MLP,Tetrabutylammonium chloride | L-aspartic acid,0.9,0.917,313.15,3,0,1.0013580322265625e-05
+Plain-MLP,Tetrabutylammonium chloride | L-aspartic acid,0.9,0.917,313.15,3,0,1.1920928955078125e-05
+XGBoost,Tetrabutylammonium chloride | L-aspartic acid,0.9,0.917,313.15,3,0,0.3360781669616699
+TS-MLP,Tetrabutylammonium chloride | L-glutamic acid,0.9,0.98,323.15,2,0,0.0016093254089355469
+CR-TS-MLP,Tetrabutylammonium chloride | L-glutamic acid,0.9,0.98,323.15,2,0,0.00015735626220703125
+Plain-MLP,Tetrabutylammonium chloride | L-glutamic acid,0.9,0.98,323.15,2,0,0.0032143592834472656
+XGBoost,Tetrabutylammonium chloride | L-glutamic acid,0.9,0.98,323.15,2,0,0.4206576347351074
+TS-MLP,Tetrabutylammonium chloride | Triethylene glycol,0.5,0.8,313.15,3,1,0.0038576126098632812
+CR-TS-MLP,Tetrabutylammonium chloride | Triethylene glycol,0.5,0.8,313.15,3,1,0.0003581047058105469
+Plain-MLP,Tetrabutylammonium chloride | Triethylene glycol,0.5,0.8,313.15,3,1,0.0014033317565917969
+XGBoost,Tetrabutylammonium chloride | Triethylene glycol,0.5,0.8,313.15,3,1,0.09846878051757812
+TS-MLP,Tetraethylammonium bromide | Levulinic acid,0.2,0.25,308.15,2,0,4.458427429199219e-05
+CR-TS-MLP,Tetraethylammonium bromide | Levulinic acid,0.2,0.25,308.15,2,0,1.049041748046875e-05
+Plain-MLP,Tetraethylammonium bromide | Levulinic acid,0.2,0.25,308.15,2,0,0.00017213821411132812
+XGBoost,Tetraethylammonium bromide | Levulinic acid,0.2,0.25,308.15,2,0,0.11532735824584961
+TS-MLP,Tetraethylammonium chloride | Acetic acid,0.25,0.333,313.15,2,0,7.748603820800781e-05
+CR-TS-MLP,Tetraethylammonium chloride | Acetic acid,0.25,0.333,313.15,2,0,1.9550323486328125e-05
+Plain-MLP,Tetraethylammonium chloride | Acetic acid,0.25,0.333,313.15,2,0,0.0002002716064453125
+XGBoost,Tetraethylammonium chloride | Acetic acid,0.25,0.333,313.15,2,0,0.12857341766357422
+TS-MLP,Tetraethylammonium chloride | Levulinic acid,0.2,0.25,308.15,2,0,6.818771362304688e-05
+CR-TS-MLP,Tetraethylammonium chloride | Levulinic acid,0.2,0.25,308.15,2,0,8.106231689453125e-06
+Plain-MLP,Tetraethylammonium chloride | Levulinic acid,0.2,0.25,308.15,2,0,0.0001289844512939453
+XGBoost,Tetraethylammonium chloride | Levulinic acid,0.2,0.25,308.15,2,0,0.07016563415527344
+TS-MLP,Tetraethylammonium chloride | Octanoic acid,0.25,0.3,303.15,2,0,6.29425048828125e-05
+CR-TS-MLP,Tetraethylammonium chloride | Octanoic acid,0.25,0.3,303.15,2,0,5.0067901611328125e-06
+Plain-MLP,Tetraethylammonium chloride | Octanoic acid,0.25,0.3,303.15,2,0,0.00017833709716796875
+XGBoost,Tetraethylammonium chloride | Octanoic acid,0.25,0.3,303.15,2,0,0.04158949851989746
+TS-MLP,Tetramethylammonium chloride | Glycerol,0.2,0.333,293.15,2,0,0.000370025634765625
+CR-TS-MLP,Tetramethylammonium chloride | Glycerol,0.2,0.333,293.15,2,1,8.0108642578125e-05
+Plain-MLP,Tetramethylammonium chloride | Glycerol,0.2,0.333,293.15,2,3,0.0003972053527832031
+XGBoost,Tetramethylammonium chloride | Glycerol,0.2,0.333,293.15,2,1,0.06992483139038086
+TS-MLP,Tetrapropylammonium bromide | Ethylene glycol,0.17,0.25,293.15,3,0,0.0005207061767578125
+CR-TS-MLP,Tetrapropylammonium bromide | Ethylene glycol,0.17,0.25,293.15,3,0,3.0994415283203125e-05
+Plain-MLP,Tetrapropylammonium bromide | Ethylene glycol,0.17,0.25,293.15,3,0,0.0009157657623291016
+XGBoost,Tetrapropylammonium bromide | Ethylene glycol,0.17,0.25,293.15,3,0,0.21607422828674316
+TS-MLP,Tetrapropylammonium bromide | Glycerol,0.2,0.333,288.75,2,0,0.0005970001220703125
+CR-TS-MLP,Tetrapropylammonium bromide | Glycerol,0.2,0.333,288.75,2,0,4.57763671875e-05
+Plain-MLP,Tetrapropylammonium bromide | Glycerol,0.2,0.333,288.75,2,0,0.0010442733764648438
+XGBoost,Tetrapropylammonium bromide | Glycerol,0.2,0.333,288.75,2,0,0.11186456680297852
+TS-MLP,Tetrapropylammonium bromide | Triethylene glycol,0.2,0.29,303.15,2,0,0.00013113021850585938
+CR-TS-MLP,Tetrapropylammonium bromide | Triethylene glycol,0.2,0.29,303.15,2,0,4.76837158203125e-06
+Plain-MLP,Tetrapropylammonium bromide | Triethylene glycol,0.2,0.29,303.15,2,0,0.0002980232238769531
+XGBoost,Tetrapropylammonium bromide | Triethylene glycol,0.2,0.29,303.15,2,0,0.1068735122680664
+TS-MLP,Tetrapropylammonium chloride | Ethanolamine,0.125,0.2,313.15,2,0,0.00010156631469726562
+CR-TS-MLP,Tetrapropylammonium chloride | Ethanolamine,0.125,0.2,313.15,2,0,2.9325485229492188e-05
+Plain-MLP,Tetrapropylammonium chloride | Ethanolamine,0.125,0.2,313.15,2,0,0.0003249645233154297
+XGBoost,Tetrapropylammonium chloride | Ethanolamine,0.125,0.2,313.15,2,2,0.10747933387756348
+TS-MLP,Thymol | 10-Undecylenic acid,0.2,0.7,298.0,6,2,0.0021882057189941406
+CR-TS-MLP,Thymol | 10-Undecylenic acid,0.2,0.7,298.0,6,1,0.0012297630310058594
+Plain-MLP,Thymol | 10-Undecylenic acid,0.2,0.7,298.0,6,2,0.0017375946044921875
+XGBoost,Thymol | 10-Undecylenic acid,0.2,0.7,298.0,6,3,0.0641169548034668
+TS-MLP,Thymol | DL-camphor,0.6,0.7,288.0,2,1,7.62939453125e-05
+CR-TS-MLP,Thymol | DL-camphor,0.6,0.7,288.0,2,0,2.9087066650390625e-05
+Plain-MLP,Thymol | DL-camphor,0.6,0.7,288.0,2,1,0.0003261566162109375
+XGBoost,Thymol | DL-camphor,0.6,0.7,288.0,2,1,0.06672000885009766
+TS-MLP,Thymol | Decanoic acid,0.25,0.6,323.15,4,2,0.0015143156051635742
+CR-TS-MLP,Thymol | Decanoic acid,0.25,0.6,323.15,4,1,0.0004181861877441406
+Plain-MLP,Thymol | Decanoic acid,0.25,0.6,323.15,4,1,0.0006167888641357422
+XGBoost,Thymol | Decanoic acid,0.25,0.6,323.15,4,1,0.07108533382415771
+TS-MLP,Trioctylphosphine oxide | Phenol,0.333,0.5,318.15,2,0,0.0012443065643310547
+CR-TS-MLP,Trioctylphosphine oxide | Phenol,0.333,0.5,318.15,2,0,0.00020956993103027344
+Plain-MLP,Trioctylphosphine oxide | Phenol,0.333,0.5,318.15,2,0,0.0018222332000732422
+XGBoost,Trioctylphosphine oxide | Phenol,0.333,0.5,318.15,2,0,0.6748151779174805

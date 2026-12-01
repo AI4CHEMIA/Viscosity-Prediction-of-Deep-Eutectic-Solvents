@@ -1,0 +1,175 @@
+{
+ "EDL": {
+  "file": "EDL.pt",
+  "pp": "a10_d20_gc40",
+  "hp": {
+   "model": "edl",
+   "hidden": [
+    448,
+    448
+   ],
+   "dropout": 0.05161752604239411,
+   "lr": 0.0005424727147777779,
+   "wd": 0.0002004711978328516,
+   "batch": 32,
+   "epochs": 800,
+   "loss": "mix",
+   "alpha": 0.7,
+   "c": 0.1,
+   "ckpt": "J",
+   "hidden_unc": [
+    128,
+    128
+   ],
+   "lam": 0.001,
+   "_note": "lambda chosen by V_rec CRPS among 0.001, 0.01, 0.1 (Results/edl/prob_vrec.csv)"
+  },
+  "n_members": 1,
+  "V_rec_AARD": 7.089627824905554,
+  "V_rec_J": 18.595857570970747
+ },
+ "CR-TS-MLP": {
+  "file": "CR-TS-MLP.pt",
+  "pp": "a10_d20_gc40",
+  "hp": {
+   "model": "cr",
+   "hidden_A": [
+    64,
+    64
+   ],
+   "hidden_D": [
+    256,
+    256
+   ],
+   "hidden_I": [
+    128,
+    128
+   ],
+   "dropout": 0.05,
+   "lr": 0.003,
+   "wd": 0.002,
+   "batch": 64,
+   "epochs": 600,
+   "loss": "mix",
+   "alpha": 0.7,
+   "c": 0.1,
+   "ckpt": "J"
+  },
+  "n_members": 10,
+  "V_rec_AARD": 4.88428333276939,
+  "V_rec_J": 7.668792447939822
+ },
+ "Hetero-ensemble": {
+  "file": "Hetero-ensemble.pt",
+  "pp": "a10_d20_gc40",
+  "hp": {
+   "model": "hetero",
+   "hidden": [
+    448,
+    448
+   ],
+   "dropout": 0.05161752604239411,
+   "lr": 0.0005424727147777779,
+   "wd": 0.0002004711978328516,
+   "batch": 32,
+   "epochs": 800,
+   "loss": "mix",
+   "alpha": 0.7,
+   "c": 0.1,
+   "ckpt": "J"
+  },
+  "n_members": 5,
+  "V_rec_AARD": 5.511244771560743,
+  "V_rec_J": 10.237150834812002
+ },
+ "Plain-MLP": {
+  "file": "Plain-MLP.pt",
+  "pp": "a10_d20_gc40",
+  "hp": {
+   "model": "plain",
+   "hidden": [
+    192,
+    192,
+    192
+   ],
+   "dropout": 0.0075,
+   "lr": 0.0019557,
+   "wd": 1.036e-05,
+   "batch": 64,
+   "epochs": 600,
+   "loss": "mae",
+   "ckpt": "J"
+  },
+  "n_members": 10,
+  "V_rec_AARD": 6.46425585021348,
+  "V_rec_J": 10.403174855063522
+ },
+ "XGBoost": {
+  "file": "XGBoost.json",
+  "pp": "a10_d20_gc40",
+  "hp": {
+   "n_estimators": 2400,
+   "max_depth": 5,
+   "learning_rate": 0.045131236532779714,
+   "subsample": 0.5134483157356182,
+   "colsample_bytree": 0.8489289223786893,
+   "min_child_weight": 3.0148860517251252,
+   "reg_lambda": 0.0024354634227806943,
+   "reg_alpha": 0.029537947047612235
+  },
+  "n_members": 1,
+  "V_rec_AARD": 9.191946655106712,
+  "V_rec_J": 15.793727351290102
+ },
+ "CatBoost": {
+  "file": "CatBoost.cbm",
+  "pp": "a20_d40_gc20",
+  "hp": {
+   "iterations": 1750,
+   "depth": 6,
+   "learning_rate": 0.038653082940637004,
+   "l2_leaf_reg": 0.8150098115491919,
+   "random_strength": 0.2704279526007743,
+   "bagging_temperature": 1.2681836508579993
+  },
+  "n_members": 1,
+  "V_rec_AARD": 7.854046037910681,
+  "V_rec_J": 12.280118150383913
+ },
+ "RandomForest": {
+  "file": "RandomForest.joblib",
+  "pp": "a20_d40_gc20",
+  "hp": {
+   "n_estimators": 400,
+   "max_depth": 20,
+   "min_samples_leaf": 1,
+   "max_features": 0.297145525858402
+  },
+  "n_members": 1,
+  "V_rec_AARD": 21.077099196545245,
+  "V_rec_J": 36.02285888768605
+ },
+ "TS-MLP": {
+  "file": "TS-MLP.pt",
+  "pp": "a10_d20_gc40",
+  "hp": {
+   "model": "ts",
+   "hidden": [
+    448,
+    448
+   ],
+   "dropout": 0.05161752604239411,
+   "lr": 0.0005424727147777779,
+   "wd": 0.0002004711978328516,
+   "batch": 32,
+   "epochs": 800,
+   "loss": "mix",
+   "alpha": 0.7,
+   "c": 0.1,
+   "ckpt": "J"
+  },
+  "n_members": 10,
+  "V_rec_AARD": 4.831209055103375,
+  "V_rec_J": 8.43637099123973
+ }
+}

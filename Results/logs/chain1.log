@@ -1,0 +1,191 @@
+== freeze 20:25:51
+12 files frozen
+== evaluate 20:25:51
+              set                                        model   N  coverage   AARD  MedARD  CVaR1  MaxARD  R2_ln  within10  over20  over30
+test_complete_743                                       TS-MLP 743     1.000  4.674   2.212 41.429  96.926  0.993    86.945   3.499   0.942
+test_complete_743                                    CR-TS-MLP 743     1.000  5.281   2.863 44.051  90.241  0.996    83.715   3.230   1.211
+test_complete_743                                    Plain-MLP 743     1.000  5.913   3.255 44.189  95.294  0.993    81.023   4.441   1.346
+test_complete_743                                          EDL 743     1.000  6.517   3.295 98.891 226.899  0.992    83.176   5.249   2.019
+test_complete_743                              Hetero-ensemble 743     1.000  5.322   2.713 48.813  97.259  0.992    84.522   4.576   1.480
+test_complete_743                                        TS+CR 743     1.000  4.803   2.359 41.392  94.523  0.995    86.003   3.096   0.942
+test_complete_743                                      XGBoost 743     1.000  8.872   5.619 65.157 101.152  0.993    71.332  11.036   3.499
+test_complete_743                                 RandomForest 743     1.000 17.072  11.807 95.653 115.710  0.976    43.876  28.937  17.497
+test_complete_743                                     CatBoost 743     1.000  7.497   4.694 53.700  92.337  0.993    75.101   6.864   3.230
+test_complete_743                          CR-TS-MLP-B (final) 743     1.000  4.469   1.924 44.746  94.672  0.995    87.214   2.961   0.942
+test_complete_743 CR-TS-MLP-B, memory = fit only (sensitivity) 743     1.000  4.644   2.003 45.913  94.672  0.994    86.945   3.365   1.077
+test_complete_743        Temperature correlation (per mixture) 731     0.984  4.015   1.240 39.011  49.498  0.998    87.415   3.146   1.094
+test_complete_743                          GC (Yu et al. 2022) 743     1.000  8.639   7.027 30.803  33.938  0.996    65.410   9.152   0.673
+test_retained_737                                       TS-MLP 737     1.000  4.499   2.200 32.744  40.804  0.998    87.246   3.121   0.814
+test_retained_737                                    CR-TS-MLP 737     1.000  5.137   2.844 36.696  53.179  0.998    83.853   2.985   1.085
+test_retained_737                                    Plain-MLP 737     1.000  5.740   3.230 35.598  42.354  0.997    81.275   4.206   1.085
+test_retained_737                                          EDL 737     1.000  6.295   3.214 91.863 226.899  0.996    83.718   4.749   1.900
+test_retained_737                              Hetero-ensemble 737     1.000  5.133   2.700 40.427  75.756  0.998    84.939   4.342   1.221
+test_retained_737                                        TS+CR 737     1.000  4.641   2.328 33.234  41.935  0.998    86.296   2.985   0.814
+test_retained_737                                      XGBoost 737     1.000  8.613   5.619 56.223 101.152  0.995    71.642  10.583   2.985
+test_retained_737                                 RandomForest 737     1.000 16.708  11.763 93.098 115.710  0.981    44.098  28.494  16.961
+test_retained_737                                     CatBoost 737     1.000  7.221   4.672 42.982  53.223  0.996    75.577   6.377   2.714
+test_retained_737                          CR-TS-MLP-B (final) 737     1.000  4.307   1.883 36.425  49.603  0.998    87.517   2.714   0.814
+test_retained_737 CR-TS-MLP-B, memory = fit only (sensitivity) 737     1.000  4.480   1.973 37.694  49.603  0.998    87.246   3.121   0.950
+test_retained_737        Temperature correlation (per mixture) 727     0.986  3.942   1.235 37.937  49.498  0.998    87.758   2.889   0.963
+test_retained_737                          GC (Yu et al. 2022) 737     1.000  8.625   7.004 30.803  33.938  0.995    65.400   9.091   0.678
+{
+ "paired_vs_GC": {
+  "test_complete_743": {
+   "N": 743,
+   "final_AARD": 4.469322369493463,
+   "GC_AARD": 8.639388813774147,
+   "diff": -4.170066444280684,
+   "ci95": [
+    -4.7659588779279405,
+    -3.551763158993481
+   ],
+   "frac_final_better": 0.7415881561238223,
+   "wilcoxon_p": 4.8153825651625516e-48,
+   "final_max": 94.67156574985836,
+   "GC_max": 33.93788540416021,
+   "final_over30": 7,
+   "GC_over30": 5,
+   "final_over50": 1,
+   "GC_over50": 0
+  },
+  "test_retained_737": {
+   "N": 737,
+   "final_AARD": 4.3072917888870945,
+   "GC_AARD": 8.624785196132041,
+   "diff": -4.317493407244947,
+   "ci95": [
+    -4.8548886287036295,
+    -3.7729480324745457
+   ],
+   "frac_final_better": 0.7435549525101763,
+   "wilcoxon_p": 5.159093001198751e-49,
+   "final_max": 49.60294245888842,
+   "GC_max": 33.93788540416021,
+   "final_over30": 6,
+   "GC_over30": 5,
+   "final_over50": 0,
+   "GC_over50": 0
+  }
+ },
+ "n_test": 743,
+ "n_test_retained": 737,
+ "test_novelty_counts": {
+  "seen_mixture": 731,
+  "new_comp": 11,
+  "known_parts": 1
+ },
+ "GC_published_check": {
+  "training": 8.1184066693008,
+  "test": 8.639388813774147
+ },
+ "EDL_median_epistemic_test": 0.0002386636533366151,
+ "EDL_median_aleatoric_test": 0.003129432484328998
+}
+== shap 20:25:58
+{
+ "explained": 1000,
+ "background": 50,
+ "seed": 42,
+ "quadrature_points": 32,
+ "output": "ln(eta/mPa s), CR-TS-MLP ensemble mean",
+ "additivity_abs_error_mean": 0.0013810346596781215,
+ "additivity_abs_error_max": 0.005244777759799035,
+ "base_value": 4.053028106689453,
+ "n_inputs": 80
+}
+ rank         display                 category  mean_abs_shap
+    1     Temperature   Experimental condition         0.7564
+    2           x_HBA              Composition         0.4408
+    3          MW_HBA         Molecular weight         0.2427
+    4 TopoPSA(NO)_HBD                  TopoPSA         0.1718
+    5     n[-CH3]_HBA Group-contribution count         0.1584
+    6      ATSC1c_HBD          Autocorrelation         0.1384
+    7      ATSC1m_HBD          Autocorrelation         0.1373
+    8 n[>N<+/>N-]_HBA Group-contribution count         0.1359
+    9     n[>CH-]_HBD Group-contribution count         0.1134
+   10      ATSC0c_HBD          Autocorrelation         0.1132
+   11    SMR_VSA1_HBA                  MoeType         0.1060
+   12      ATSC1s_HBD          Autocorrelation         0.1014
+   13       n[SC]_HBD Group-contribution count         0.0917
+   14      MATS1c_HBA          Autocorrelation         0.0887
+   15      MATS3c_HBA          Autocorrelation         0.0880
+                             group  n_inputs  mean_abs_group_shap  sum_of_member_mean_abs
+                       Temperature         1               0.7564                  0.7564
+           HBD Mordred descriptors        20               0.6262                  1.2153
+           HBA Mordred descriptors        10               0.4545                  0.6456
+Composition (x_HBA, x_HBD jointly)         2               0.4408                  0.4408
+                  HBA group counts        19               0.2591                  0.7200
+                      Molar masses         2               0.2339                  0.2908
+                  HBD group counts        21               0.1937                  0.7181
+              DES class indicators         5               0.0925                  0.1096
+== physical 20:30:12
+              model  mixtures  monotone_pct  with_extremum_pct  with_flat_steps_pct  median_roughness
+          CR-TS-MLP       294       100.000              0.000                  0.0             0.001
+CR-TS-MLP-B (final)       282       100.000              0.000                  0.0             0.001
+          Plain-MLP       294        96.259              3.741                  0.0             0.008
+             TS-MLP       294       100.000              0.000                  0.0             0.001
+            XGBoost       294         0.000             59.864                100.0             0.350
+    model  pairs  monotone_pct  one_extremum_pct  oscillating_pct  median_roughness
+CR-TS-MLP     54        83.333            16.667            0.000             0.000
+Plain-MLP     54        77.778            14.815            7.407             0.001
+   TS-MLP     54        77.778            14.815            7.407             0.000
+  XGBoost     54        72.222            14.815           12.963             0.115
+model                                            CR-TS-MLP  TS-MLP
+pair                                                              
+Choline chloride | Glycerol                          24.33   31.56
+Choline chloride | Urea                              85.75   82.11
+Chromic chloride hexahydrate | Choline chloride  264060.19   90.77
+DL-menthol | Octanoic acid                           12.48   17.47
+Tetrabutylammonium chloride | Ethylene glycol         6.99    7.56
+Thymol | Decanoic acid                               16.18    9.03
+model
+CR-TS-MLP    28379.84
+TS-MLP          36.39
+Name: ARD, dtype: float64 GC model
+CR-TS-MLP    8.38
+TS-MLP       8.38
+dtype: float64
+== gcv pair HBA 20:42:08
+    name grouping       novelty    N   AARD  MedARD  CVaR1   MaxARD      J  over20  coverage
+ts_final     pair           NaN 1486 50.757  26.969 712.33 1367.786 121.99  58.479       1.0
+ts_final     pair   known_parts  999 42.470  26.203    NaN      NaN    NaN     NaN       NaN
+ts_final     pair new_component  487 67.757  28.051    NaN      NaN    NaN     NaN       NaN | 596s
+    name grouping       novelty    N    AARD  MedARD    CVaR1    MaxARD       J  over20  coverage
+cr_final     pair           NaN 1486 103.214  21.932 5825.993 24401.387 685.813  52.423       1.0
+cr_final     pair   known_parts  999  31.653  21.018      NaN       NaN     NaN     NaN       NaN
+cr_final     pair new_component  487 250.010  22.180      NaN       NaN     NaN     NaN       NaN | 268s
+     name grouping       novelty    N    AARD  MedARD    CVaR1   MaxARD     J  over20  coverage
+cat_final     pair           NaN 1486 106.993  27.828 4819.068 5912.643 588.9  61.777       1.0
+cat_final     pair   known_parts  999  46.323  22.929      NaN      NaN   NaN     NaN       NaN
+cat_final     pair new_component  487 231.447  35.385      NaN      NaN   NaN     NaN       NaN | 142s
+    name grouping       novelty    N   AARD  MedARD   CVaR1   MaxARD       J  over20  coverage
+ts_final      HBA           NaN 1486 57.415  36.706 678.626 1068.078 125.277  66.487       1.0
+ts_final      HBA new_component 1486 57.415  36.706     NaN      NaN     NaN     NaN       NaN | 580s
+    name grouping       novelty    N      AARD  MedARD       CVaR1       MaxARD          J  over20  coverage
+cr_final      HBA           NaN 1486 27519.129  30.651 2720408.319 21909049.608 299559.961  63.661       1.0
+cr_final      HBA new_component 1486 27519.129  30.651         NaN          NaN        NaN     NaN       NaN | 259s
+     name grouping       novelty    N   AARD  MedARD    CVaR1   MaxARD       J  over20  coverage
+cat_final      HBA           NaN 1486 78.294   48.84 1024.697 1633.934 180.764   75.37       1.0
+cat_final      HBA new_component 1486 78.294   48.84      NaN      NaN     NaN     NaN       NaN | 138s
+== capacity 21:15:33
+   name  seed   N  AARD  MedARD  CVaR1  MaxARD      J  over20
+cap_w64     0 278 6.899   4.442 51.221  56.431 12.021   6.115 | 44s
+   name grouping       novelty    N   AARD  MedARD    CVaR1   MaxARD       J  over20  coverage
+cap_w64     pair           NaN 1486 52.300  28.656 1049.234 3201.909 157.224   61.44       1.0
+cap_w64     pair   known_parts  999 51.468  26.561      NaN      NaN     NaN     NaN       NaN
+cap_w64     pair new_component  487 54.008  32.560      NaN      NaN     NaN     NaN       NaN | 207s
+    name  seed   N  AARD  MedARD  CVaR1  MaxARD      J  over20
+cap_w128     0 278 6.226   3.653 42.686  63.239 10.495   5.396 | 47s
+    name grouping       novelty    N   AARD  MedARD   CVaR1   MaxARD       J  over20  coverage
+cap_w128     pair           NaN 1486 47.361  27.017 664.957 1714.638 113.857  58.143       1.0
+cap_w128     pair   known_parts  999 41.563  26.170     NaN      NaN     NaN     NaN       NaN
+cap_w128     pair new_component  487 59.255  28.077     NaN      NaN     NaN     NaN       NaN | 268s
+    name  seed   N  AARD  MedARD  CVaR1  MaxARD     J  over20
+cap_w256     0 278 5.215   3.084 32.472  38.168 8.462   4.676 | 58s
+    name grouping       novelty    N   AARD  MedARD  CVaR1   MaxARD      J  over20  coverage
+cap_w256     pair           NaN 1486 45.085  24.561 538.34 1401.696 98.919  55.653       1.0
+cap_w256     pair   known_parts  999 37.367  24.381    NaN      NaN    NaN     NaN       NaN
+cap_w256     pair new_component  487 60.918  25.574    NaN      NaN    NaN     NaN       NaN | 289s
+    name  seed   N  AARD  MedARD  CVaR1  MaxARD     J  over20
+cap_w448     0 278 5.172   2.675 32.788  41.462 8.451   3.957 | 89s
+== done 21:32:37

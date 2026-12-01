@@ -1,0 +1,11 @@
+{
+  "explained": 1000,
+  "background": 50,
+  "seed": 42,
+  "quadrature_points": 32,
+  "output": "ln(eta/mPa s), CR-TS-MLP ensemble mean",
+  "additivity_abs_error_mean": 0.0013810346596781215,
+  "additivity_abs_error_max": 0.005244777759799035,
+  "base_value": 4.053028106689453,
+  "n_inputs": 80
+}

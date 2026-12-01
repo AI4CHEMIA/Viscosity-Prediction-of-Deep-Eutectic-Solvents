@@ -1,0 +1,19 @@
+EDL {'member': 0, 'seed': 100, 'member_val_J': 18.595857570970747, 'best_epoch': 566, 'ensemble_val_AARD': 7.089627824905554, 'ensemble_val_J': 18.595857570970747, 'secs': 138}
+Hetero-ensemble {'member': 0, 'seed': 100, 'member_val_J': 9.193413272336553, 'best_epoch': 726, 'ensemble_val_AARD': 5.263788382828632, 'ensemble_val_J': 9.193413272336553, 'secs': 101}
+Hetero-ensemble {'member': 1, 'seed': 101, 'member_val_J': 11.61024574312669, 'best_epoch': 685, 'ensemble_val_AARD': 5.481098053302461, 'ensemble_val_J': 10.146380659538824, 'secs': 92}
+Hetero-ensemble {'member': 2, 'seed': 102, 'member_val_J': 9.603175307183, 'best_epoch': 677, 'ensemble_val_AARD': 5.418074423893903, 'ensemble_val_J': 9.900237357686255, 'secs': 92}
+Hetero-ensemble {'member': 3, 'seed': 103, 'member_val_J': 11.393878428312757, 'best_epoch': 568, 'ensemble_val_AARD': 5.545384707133834, 'ensemble_val_J': 10.156160355288373, 'secs': 93}
+Hetero-ensemble {'member': 4, 'seed': 104, 'member_val_J': 10.760667541733286, 'best_epoch': 701, 'ensemble_val_AARD': 5.511244771560743, 'ensemble_val_J': 10.237150834812002, 'secs': 93}
+Plain-MLP {'member': 0, 'seed': 100, 'member_val_J': 11.025818443212252, 'best_epoch': 504, 'ensemble_val_AARD': 6.721076912557082, 'ensemble_val_J': 11.025818443212252, 'secs': 30}
+Plain-MLP {'member': 1, 'seed': 101, 'member_val_J': 12.046610158758355, 'best_epoch': 527, 'ensemble_val_AARD': 6.7819738622593775, 'ensemble_val_J': 11.141524330592524, 'secs': 29}
+Plain-MLP {'member': 2, 'seed': 102, 'member_val_J': 10.830744646053066, 'best_epoch': 508, 'ensemble_val_AARD': 6.696122682002643, 'ensemble_val_J': 10.644625786488117, 'secs': 27}
+Plain-MLP {'member': 3, 'seed': 103, 'member_val_J': 12.416239526444045, 'best_epoch': 431, 'ensemble_val_AARD': 6.710941616776987, 'ensemble_val_J': 10.737087259868105, 'secs': 28}
+Plain-MLP {'member': 4, 'seed': 104, 'member_val_J': 11.03375421017115, 'best_epoch': 513, 'ensemble_val_AARD': 6.634752416111629, 'ensemble_val_J': 10.622191322066577, 'secs': 32}
+Plain-MLP {'member': 5, 'seed': 105, 'member_val_J': 11.469044654231663, 'best_epoch': 533, 'ensemble_val_AARD': 6.6076387267778065, 'ensemble_val_J': 10.674521044992504, 'secs': 33}
+Plain-MLP {'member': 6, 'seed': 106, 'member_val_J': 10.811807091794918, 'best_epoch': 531, 'ensemble_val_AARD': 6.597016472442817, 'ensemble_val_J': 10.624140286380431, 'secs': 29}
+Plain-MLP {'member': 7, 'seed': 107, 'member_val_J': 10.0499353857989, 'best_epoch': 510, 'ensemble_val_AARD': 6.540515889242408, 'ensemble_val_J': 10.412330694426908, 'secs': 28}
+Plain-MLP {'member': 8, 'seed': 108, 'member_val_J': 11.437281542630302, 'best_epoch': 459, 'ensemble_val_AARD': 6.486054904451008, 'ensemble_val_J': 10.372619943689324, 'secs': 28}
+Plain-MLP {'member': 9, 'seed': 109, 'member_val_J': 11.24920813243996, 'best_epoch': 551, 'ensemble_val_AARD': 6.46425585021348, 'ensemble_val_J': 10.403174855063522, 'secs': 28}
+XGBoost V_rec AARD 9.192 J 15.794
+CatBoost V_rec AARD 7.854 J 12.280
+RandomForest V_rec AARD 21.077 J 36.023

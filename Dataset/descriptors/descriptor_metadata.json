@@ -1,0 +1,15 @@
+{
+  "rdkit": "2026.09.2",
+  "mordredcommunity": "2.0.7",
+  "numpy": "2.5.3",
+  "python": "3.13.18",
+  "n_compounds": 111,
+  "n_2d": 1613,
+  "n_3d_only": 213,
+  "embedding": "ETKDGv3, randomSeed 42 (fallback 43, 44, then 42 with useRandomCoords), AddHs, UFF maxIters 2000",
+  "conformer_status": {
+    "embedded+UFF": 111
+  },
+  "nan_fraction_2d": 0.19465156414939427,
+  "nan_fraction_3d": 0.020259696316034345
+}

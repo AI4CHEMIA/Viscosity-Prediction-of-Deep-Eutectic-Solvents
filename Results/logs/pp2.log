@@ -1,0 +1,12 @@
+           name  seed   N  AARD  MedARD  CVaR1  MaxARD     J  over20
+pp_a20_d40_gc40     0 278 4.998   2.288 39.884  51.506 8.986   4.676 | 88s
+           name  seed   N  AARD  MedARD  CVaR1  MaxARD     J  over20
+pp_a20_d40_gc90     0 278 5.041   2.406 39.672  44.298 9.008   4.317 | 89s
+           name  seed   N  AARD  MedARD  CVaR1  MaxARD     J  over20
+pp_a10_d20_gc40     0 278 4.937   2.223 36.416  46.816 8.578   4.317 | 88s
+         name  seed   N  AARD  MedARD  CVaR1  MaxARD     J  over20
+pp_a0_d0_gc90     0 278 5.047   2.467 41.223  51.932 9.169   4.317 | 56s
+           name  seed   N  AARD  MedARD  CVaR1  MaxARD     J  over20
+pp_a20_d40_gc10     0 278 4.735   2.306 34.187  40.972 8.153   3.597 | 76s
+           name  seed   N  AARD  MedARD  CVaR1  MaxARD     J  over20
+pp_a40_d80_gc40     0 278 5.324   2.434 44.089  56.853 9.733   5.036 | 83s
