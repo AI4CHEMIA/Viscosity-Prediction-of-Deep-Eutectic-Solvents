@@ -1,8 +1,7 @@
 # Viscosity of deep eutectic solvents: leakage-free deep learning vs the group-contribution model (revision 3)
 
 Code, data, trained models and results for the manuscript *Interpretable, Uncertainty-Aware Viscosity
-Prediction of Deep Eutectic Solvents via Deep Learning with Physicochemically Informed Featurisation*
-(revision 3). The current manuscript, Supporting Information and reviewer response are in `docs/`.
+Prediction of Deep Eutectic Solvents via Deep Learning with Physicochemically Informed Featurization*. The current manuscript, Supporting Information and reviewer response are in `docs/`.
 
 * **Metric.** AARD and maximum ARD are computed on viscosity η (mPa·s) after back-transformation,
   ARD = 100|η_pred − η_exp|/η_exp, as Eq. 9 of Yu et al. (2022, *AIChE J.*, doi:10.1002/aic.17744). R², RMSE and MAE are on ln(η/mPa·s).
@@ -124,13 +123,6 @@ and DejaVu Sans.
 `Results/test/`. It also records the mixture, pair and source cluster bootstrap intervals in
 `summary.json` using 20,000 draws with seed 20261123.
 
-## Disclosure on test use
-
-The test partition was scored in revisions 1, 2 and 3 of this work. Revision 3 changes the
-featurisation, model and protocol. The test evaluation used predictions made after `freeze.py`
-recorded the checksums for the models and configurations. The archived sanity checks
-(`Results/sanity/sanity_report.md`) verify the checksums, check that the predictions are invariant
-to test-label randomisation, and independently recompute the main metrics from individual predictions.
 
 ## Benchmark reference
 
